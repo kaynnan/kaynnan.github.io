@@ -1,0 +1,24 @@
+import { execSync } from "node:child_process";
+import { cpSync, existsSync, mkdirSync, readdirSync, rmSync } from "node:fs";
+import { dirname, join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const here = dirname(fileURLToPath(import.meta.url));
+const app = resolve(here, "..");
+const root = resolve(app, "..");
+const out = join(app, "out");
+
+console.log("building app...");
+execSync("npm run build", { cwd: app, stdio: "inherit" });
+
+for (const name of ["index.html", "assets", "_next", "404.html", "index.txt"]) {
+  const target = join(root, name);
+  if (existsSync(target)) rmSync(target, { recursive: true, force: true });
+}
+
+mkdirSync(root, { recursive: true });
+for (const entry of readdirSync(out)) {
+  cpSync(join(out, entry), join(root, entry), { recursive: true });
+}
+
+console.log("published to", root);

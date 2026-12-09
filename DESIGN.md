@@ -1,43 +1,38 @@
 # DESIGN.md — Kaynnan Bardauil Lemes
 
-> Histórico: este arquivo descrevia a versão anterior (sem imagens, acento verde-ácido,
-> Syne/Figtree). A versão atual segue o sistema Figma entregue pelo usuário, documentado
-> em `docs/superpowers/specs/2026-11-23-portfolio-redesign-design.md`.
+Portfólio seguindo o layout do template `usmanoffcom/mini-portfolio`, com as cores do Kaynnan e conteúdo real.
 
-## Sistema visual atual (Figma)
+## Stack
 
-Portfólio editorial escuro, denso e com personalidade — reproduzido fielmente do código
-React/Vite entregue, com conteúdo real de Kaynnan.
+- Next.js 14 (`output: 'export'`) em `next/`.
+- Tailwind CSS 3 + framer-motion + three.js.
+- Publicado na raiz por `next/scripts/publish.mjs` (copia `next/out`).
 
-### Tokens
+## Tokens
 
 | Token | Valor |
 | --- | --- |
-| `--page` | `#11071f` |
-| `--header` | `#1a0b2e` |
-| `--purple` | `#7127ba` |
-| `--lilac` | `#a362ff` |
-| `--project-copy` | `#ccd6f6` |
+| Fundo (`black-100`) | `#080b08` |
+| Acento (`neon` / `purple`) | `#b6ff3c` |
+| Secundário (`blue-100` / `cyan`) | `#5ef2ff` |
+| Texto (`white-100`) | `#ccd6f6` |
 
-### Tipografia (Figma)
+## Seções
 
-- `Preahvihear` — corpo e manchetes (`--body-font`).
-- `Poppins` Medium/SemiBold — UI, cards e projetos.
-- `Plus Jakarta Sans` SemiBold — navegação.
-- `PoetsenOne` e `Poor Story` — acentos ocasionais.
-- Todas via `@font-face` em `static.figma.com`, com fallback `sans-serif`.
+1. Floating nav (sobre, projetos, posts, contato).
+2. Hero com spotlights e grid, manchete gerada e CTA.
+3. Bento grid com dados do Kaynnan.
+4. Projetos em cards PinContainer (ARSEG, CBS/IBS, IntegraMais, migrações Odoo).
+5. Postagens (publicação do LinkedIn sobre IntegraMais).
+6. Tecnologias.
+7. Experiência em moving borders.
+8. Approach em 3 fases com canvas reveal.
+9. Footer com CTA, email e sociais.
 
-### Componentes
+## Assets
 
-- Header sticky com marca, 3 links e menu mobile.
-- Hero com retrato/monograma, seta, manchete e anel "cover".
-- 4 cards de experiência com órbitas e botão LEARN MORE.
-- Grid de 12 tecnologias e `skill-universe` com planetas, beams e 11 satélites.
-- 2 projetos alternados com painel glassmorphism.
-- Contato com email e links sociais reais.
+Assets do template e do portfólio anterior em `next/public`. A foto de perfil é `profile.jpeg`. Assets com nomes do autor original (`rent-logo.png`, `yappix.svg`) foram removidos.
 
-### Assets
+## Decisões
 
-56 arquivos em `/mnt/c/Users/Odoo/Downloads/assets`, copiados para `app/public/assets` e
-publicados em `assets/` na raiz. Nenhum asset inventado; a foto de outra pessoa do template
-foi trocada por monograma KBL, e o logo Facebook por texto TIS.
+Ver `docs/rfc/RFC-001-refactor-portfolio-mini-portfolio.md`, `docs/adr/ADR-001-migrar-portfolio-para-nextjs-template.md` e `docs/tdd/TDD-001-refactor-portfolio.md`.

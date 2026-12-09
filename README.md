@@ -1,27 +1,39 @@
 # kaynnan.github.io
 
-Personal portfolio website of **Kaynnan Bardauil Lemes**, Senior Full Stack Developer, Odoo specialist and OCA contributor.
+Portfólio de **Kaynnan Bardauil Lemes**, Senior Full Stack Developer, especialista Odoo e contribuidor OCA.
 
-Live at: https://kaynnan.github.io
+Publicado em: https://kaynnan.github.io
 
-## About
+## Desenvolvimento
 
-Bilingual (English / Portuguese) single-page site with my technical stack, selected work, experience, services and contact information.
+```bash
+cd next
+npm install
+npm run dev
+```
 
-- Python, Odoo (v14 to v18), React, Node.js and PostgreSQL
-- Integrations: REST, SOAP, SAP, payment gateways and webhooks
-- Brazilian fiscal compliance: NF-e, NFS-e, SPED and CBS/IBS tax reform
+## Build e publicação
 
-## Tech
+```bash
+cd next
+npm run publish:site
+```
 
-Static site: a single `index.html` with inline CSS and JavaScript, hosted on GitHub Pages. No build step required.
+O comando gera `next/out` e copia o resultado para a raiz do repositório (GitHub Pages).
 
-## Contact
+## Conteúdo
+
+- `next/data/index.ts`: navegação, bento, projetos, experiência, tecnologias e sociais.
+- `next/data/posts.ts`: postagens (LinkedIn).
+
+## Decisões
+
+- `docs/rfc/RFC-001-refactor-portfolio-mini-portfolio.md`
+- `docs/adr/ADR-001-migrar-portfolio-para-nextjs-template.md`
+- `docs/tdd/TDD-001-refactor-portfolio.md`
+
+## Contato
 
 - Email: kaynnanx1@gmail.com
 - LinkedIn: https://www.linkedin.com/in/kaynnanbardauil
 - GitHub: https://github.com/kaynnan
-
-## Author
-
-Kaynnan Bardauil Lemes
