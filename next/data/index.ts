@@ -147,6 +147,6 @@ export const workExperience = [
 export const socialMedia = [
   { id: 1, img: "/git.svg", link: "https://github.com/kaynnan" },
   { id: 2, img: "/link.svg", link: "https://www.linkedin.com/in/kaynnanbardauil" },
-  { id: 3, img: "/wha.svg", link: "mailto:kaynnanx1@gmail.com" },
+  { id: 3, img: "/wha.svg", link: "https://wa.me/5534999970763" },
   { id: 4, img: "/app.svg", link: "https://www.workana.com/freelancer/a1292a22656bc7a7d133d85385ff4b7b" },
 ];
