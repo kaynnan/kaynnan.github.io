@@ -89,9 +89,9 @@ export const projects = [
     id: 3,
     title: "IntegraMais — Guarda Mirim",
     des: "Management platform for apprentice recruitment, payroll, social quota, partner company evaluations and notifications, delivered in 12 RFC-driven phases with CI/CD and automated migrations.",
-    img: "/b1.svg",
+    img: "/integramais.jpeg",
     iconLists: ["/re.svg", "/tail.svg", "/dockerName.svg", "/next.svg"],
-    link: "mailto:kaynnanx1@gmail.com?subject=IntegraMais",
+    link: "https://lnkd.in/p/diyS4urx",
   },
   {
     id: 4,

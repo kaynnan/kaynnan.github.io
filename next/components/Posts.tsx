@@ -22,9 +22,11 @@ const Posts = () => {
                 <div className="relative w-full h-full overflow-hidden lg:rounded-3xl bg-black-100">
                   <img src="/bg.png" alt="bgimg" />
                 </div>
-                <div className="z-10 absolute inset-0 flex items-center justify-center">
-                  <span className="text-neon text-6xl font-bold">{"{ }"}</span>
-                </div>
+                <img
+                  src="/integramais.jpeg"
+                  alt="IntegraMais dashboard"
+                  className="z-10 absolute inset-0 h-full w-full object-cover"
+                />
               </div>
 
               <p className="text-sm text-white-100">{post.date}</p>
