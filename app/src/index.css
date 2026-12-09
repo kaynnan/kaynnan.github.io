@@ -506,14 +506,13 @@
 }
 
 .portrait-symbol {
-  object-fit: contain;
-  padding: 40px;
-  top: 18px;
+  object-fit: cover;
+  object-position: 50% 18%;
+  top: 20px;
   left: 20px;
   width: 218px;
   height: 218px;
   border-radius: 50%;
-  background: linear-gradient(150deg, rgba(94, 242, 255, 0.35), rgba(113, 39, 186, 0.2));
 }
 
 .skill-universe {

@@ -189,7 +189,7 @@ export default function App() {
           <div className="hero-intro">
             <div className="portrait-wrap">
               <img className="portrait-glow" src={`${A}/a50e1.svg`} alt="" />
-              <img className="portrait portrait-symbol" src={`${A}/k-symbol.svg`} alt="K monogram" />
+              <img className="portrait portrait-symbol" src={`${A}/profile.jpeg`} alt="Kaynnan Bardauil Lemes" />
             </div>
             <img className="hello-arrow" src={`${A}/0f0ff.svg`} alt="" />
             <p className="hello">
