@@ -66,12 +66,14 @@ const RecentProjects = () => {
                 </div>
 
                 <div className="flex justify-center items-center">
-                <a href={item.link} target="_blank" rel="noopener noreferrer" className="flex justify-center items-center z-10">
-                  <p className="flex lg:text-xl md:text-xs text-sm text-neon">
-                      View project
-                  </p>
-                    <FaLocationArrow className="ms-3" color="#b6ff3c" />
-                  </a>
+                  {item.link.startsWith("http") && (
+                    <a href={item.link} target="_blank" rel="noopener noreferrer" className="flex justify-center items-center z-10">
+                      <p className="flex lg:text-xl md:text-xs text-sm text-neon">
+                          View project
+                      </p>
+                        <FaLocationArrow className="ms-3" color="#b6ff3c" />
+                      </a>
+                  )}
                 </div>
               </div>
             </PinContainer>
