@@ -1,9 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 35 42.5517" width="35" height="42.5517" fill="none">
-  <title>K</title>
-  <g stroke="#ffffff" stroke-width="4" stroke-linecap="square">
-    <path d="M0 2H35"/>
-    <path d="M0 40.5517H35"/>
-    <path d="M7 2V40.5517"/>
-    <path d="M30 2L9 21.2758L30 40.5517"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 260" fill="none">
+  <defs>
+    <linearGradient id="nexusGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6D365" />
+      <stop offset="50%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#9E7B1C" />
+    </linearGradient>
+    <linearGradient id="nexusCyan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" />
+      <stop offset="100%" stop-color="#0072FF" />
+    </linearGradient>
+    <linearGradient id="darkPlate" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141C2B" />
+      <stop offset="100%" stop-color="#090D16" />
+    </linearGradient>
+  </defs>
+
+  
+  <path d="M84 18 L96 76 L120 66 L144 76 L156 18 L174 88 L194 158 L166 172 L152 216 L120 244 L88 216 L74 172 L46 158 L66 88 Z" fill="url(#darkPlate)" stroke="url(#nexusGold)" stroke-width="4" stroke-linejoin="round" />
+
+  
+  <path d="M87 38 L94 72 L80 78 Z" fill="none" stroke="url(#nexusGold)" stroke-width="2.2" />
+  <path d="M153 38 L146 72 L160 78 Z" fill="none" stroke="url(#nexusGold)" stroke-width="2.2" />
+  <circle cx="87" cy="54" r="2.2" fill="url(#nexusCyan)" />
+  <circle cx="153" cy="54" r="2.2" fill="url(#nexusCyan)" />
+
+  
+  <path d="M68 96 L90 108 L86 164 L54 152 Z" fill="none" stroke="url(#nexusGold)" stroke-width="2.5" />
+  <line x1="63" y1="112" x2="88" y2="122" stroke="url(#nexusGold)" stroke-width="2.5" />
+  <line x1="59" y1="128" x2="87" y2="138" stroke="url(#nexusGold)" stroke-width="2.5" />
+  <line x1="56" y1="142" x2="86" y2="152" stroke="url(#nexusGold)" stroke-width="2.5" />
+
+  
+  <path d="M172 96 L150 108 L154 164 L186 152 Z" fill="none" stroke="url(#nexusGold)" stroke-width="2.5" />
+  <line x1="177" y1="112" x2="152" y2="122" stroke="url(#nexusGold)" stroke-width="2.5" />
+  <line x1="181" y1="128" x2="153" y2="138" stroke="url(#nexusGold)" stroke-width="2.5" />
+  <line x1="184" y1="142" x2="154" y2="152" stroke="url(#nexusGold)" stroke-width="2.5" />
+
+  
+  <path d="M96 84 L120 74 L144 84 L148 134 L134 176 L120 188 L106 176 L92 134 Z" fill="#0D131F" stroke="url(#nexusGold)" stroke-width="3" stroke-linejoin="round" />
+
+  
+  <polygon points="98,118 112,124 108,131 96,125" fill="url(#nexusCyan)" />
+  <polygon points="142,118 128,124 132,131 144,125" fill="url(#nexusCyan)" />
+
+  
+  <path d="M112 128 L120 166 L128 128" fill="none" stroke="url(#nexusGold)" stroke-width="2.5" />
+  <polygon points="113,166 127,166 120,175" fill="url(#nexusGold)" />
+  <path d="M108 182 L120 186 L132 182" fill="none" stroke="url(#nexusGold)" stroke-width="2.5" stroke-linecap="round" />
+
+  
+  <path d="M112 86 L117 96 L117 108 M128 86 L123 96 L123 108" stroke="url(#nexusCyan)" stroke-width="2" stroke-linecap="round" />
+  <circle cx="120" cy="104" r="4" fill="url(#nexusCyan)" />
+
+  
+  <path d="M92 184 L120 212 L148 184" fill="none" stroke="url(#nexusGold)" stroke-width="3" />
+  <path d="M88 198 L120 228 L152 198" fill="none" stroke="url(#nexusGold)" stroke-width="3" />
 </svg>
