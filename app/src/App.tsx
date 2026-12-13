@@ -13,20 +13,20 @@ type Experience = {
 
 const experiences: Experience[] = [
   {
+    icon: "k-symbol.svg",
+    orbit: "5d777.svg",
+    title: "Founder · NEXUS SOLUTIONS",
+    period: "Discovery to delivery",
+    body: "Software architecture, custom SaaS platforms, intelligent automation and B2B technical consulting.",
+    extra: "Leading NEXUS SOLUTIONS (Ark Solutions): turning business requirements into scalable web platforms, ERP integrations and production-ready cloud architectures.",
+  },
+  {
     icon: "tech-odoo.svg",
     orbit: "5d777.svg",
     title: "Odoo Developer · TIS",
     period: "Dec 2025 – now",
     body: "Regulatory reporting, insurance integrations and release automation for the Angolan market.",
     extra: "Odoo for Brazil and Angola: ARSEG workbooks, SOAP connectors and versioned releases with remote teams.",
-  },
-  {
-    icon: "864c9.png",
-    orbit: "5d777.svg",
-    title: "Founder · Ark Solutions",
-    period: "Discovery to delivery",
-    body: "Discovery, requirements, scoping and solution design for client projects.",
-    extra: "Turned vague briefs into scoped work with clear deliverables, timelines and a stack that fits the problem.",
   },
   {
     icon: "tech-odoo.svg",
@@ -164,8 +164,8 @@ export default function App() {
   return (
     <div className="portfolio-shell">
       <header className="site-header">
-        <a className="brand" href="#home" aria-label="Portfolio home">
-          <img src={`${A}/k-symbol.svg`} alt="" />
+        <a className="brand" href="#home" aria-label="NEXUS SOLUTIONS — Portfolio home">
+          <img src={`${A}/k-symbol.svg`} alt="NEXUS SOLUTIONS Logo" />
         </a>
         <button
           type="button"
@@ -214,14 +214,15 @@ export default function App() {
               I&apos;m a Software Engineer.<span className="cursor">|</span>
             </h2>
             <p className="designation">
-              Currently, I&apos;m a Senior Full Stack Developer at <span className="company">TIS</span>
+              Founder at <span className="company">NEXUS SOLUTIONS</span> · Senior Full Stack Developer at{" "}
+              <span className="company">TIS</span>
             </p>
             <p className="bio">
               Eight years building software, five of them with Python and Odoo v14 to v18.
               <br />
-              I build ERP platforms, web applications and integrations used every day by companies
+              Through NEXUS SOLUTIONS, I architect and deliver ERP platforms, SaaS applications and
               <br />
-              in Brazil and Angola, from discovery to deployment.
+              integrations used every day by companies in Brazil and Angola, from discovery to deployment.
             </p>
           </div>
         </section>
@@ -260,7 +261,7 @@ export default function App() {
             <img className="orbit orbit-3" src={`${A}/f35ed.svg`} alt="" />
             <img className="orbit orbit-4" src={`${A}/ebf17.svg`} alt="" />
             <img className="planet" src={`${A}/ffb89.svg`} alt="" />
-            <img className="planet-logo" src={`${A}/planet-logo-k.svg`} alt="" />
+            <img className="planet-logo" src={`${A}/k-symbol.svg`} alt="NEXUS SOLUTIONS" />
             {satellites.map(([icon, className]) => (
               <img key={icon} className={className} src={`${A}/${icon}`} alt="" />
             ))}
@@ -288,7 +289,7 @@ export default function App() {
       <footer id="contact" className="contact section-width">
         <h2>Contact</h2>
         <p>
-          Open to remote roles and long-term contracts, available immediately.
+          Open to remote roles, B2B consulting and long-term contracts, available immediately.
           <br />
           Send the context and I will reply with a plan, a timeline and a price.
         </p>
@@ -300,6 +301,9 @@ export default function App() {
           <a href="https://www.linkedin.com/in/kaynnanbardauil" aria-label="LinkedIn">LinkedIn</a>
           <a href="https://www.workana.com/freelancer/a1292a22656bc7a7d133d85385ff4b7b" aria-label="Workana">Workana</a>
         </div>
+        <p className="legal-note" style={{ marginTop: "1.5rem", fontSize: "0.75rem", opacity: 0.6 }}>
+          NEXUS SOLUTIONS LICENCIAMENTO DE SOFTWARES LTDA · CNPJ 64.001.620/0001-28
+        </p>
       </footer>
     </div>
   );
