@@ -3,9 +3,10 @@ import "./globals.css";
 import { ThemeProvider } from "./provider";
 
 export const metadata: Metadata = {
-  title: "Kaynnan Bardauil Lemes — Portfolio",
+  title:
+    "Kaynnan Bardauil Lemes · NEXUS SOLUTIONS | Full Stack & Odoo Engineer",
   description:
-    "Senior Full Stack Developer, Odoo specialist and OCA contributor. Systems that run in production.",
+    "Arquitetura de software, plataformas SaaS, automações e Odoo ERP em produção. Software engineering, SaaS platforms, automation and production Odoo ERP by NEXUS SOLUTIONS.",
 };
 
 export default function RootLayout({
@@ -14,7 +15,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="pt" suppressHydrationWarning>
       <head>
         <link rel="icon" href="/favicon.svg" sizes="any" />
       </head>

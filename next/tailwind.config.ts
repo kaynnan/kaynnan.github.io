@@ -28,10 +28,10 @@ const config = {
     extend: {
       colors: {
         black: {
-          DEFAULT: "#080b08",
-          100: "#080b08",
-          200: "rgba(16, 32, 12, 0.75)",
-          300: "rgba(182, 255, 60, 0.125)",
+          DEFAULT: "#07090e",
+          100: "#07090e",
+          200: "rgba(10, 14, 22, 0.75)",
+          300: "rgba(212, 175, 55, 0.15)",
         },
         white: {
           DEFAULT: "#FFF",
@@ -39,11 +39,11 @@ const config = {
           200: "#a8b5cc",
         },
         blue: {
-          "100": "#5ef2ff",
+          "100": "#00f0ff",
         },
-        purple: "#b6ff3c",
-        neon: "#b6ff3c",
-        cyan: "#5ef2ff",
+        purple: "#d4af37",
+        neon: "#d4af37",
+        cyan: "#00f0ff",
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
