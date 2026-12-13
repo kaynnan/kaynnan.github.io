@@ -3,82 +3,71 @@
 import { FaLocationArrow } from "react-icons/fa6";
 
 import { projects } from "@/data";
+import { useI18n } from "./LanguageProvider";
 import { PinContainer } from "./ui/Pin";
 
 const RecentProjects = () => {
+  const { t } = useI18n();
+
   return (
-    <div className="py-20">
-      <h1 className="heading">
-        A small selection of{" "}
-        <span className="text-neon">recent projects</span>
-      </h1>
+    <div id="projects" className="py-20">
+      <h2 className="heading">
+        {t.projects.heading.split(" ").slice(0, -2).join(" ")}{" "}
+        <span className="text-neon">
+          {t.projects.heading.split(" ").slice(-2).join(" ")}
+        </span>
+      </h2>
       <div className="flex flex-wrap items-center justify-center p-4 gap-16 mt-10">
-        {projects.map((item) => (
-          <div
-            className="lg:min-h-[32.5rem] h-[25rem] flex items-center justify-center sm:w-96 w-[80vw]"
-            key={item.id}
-          >
-            <PinContainer
-              title={item.title} // Передаем title из объекта projects
-              href={item.link}   // Передаем ссылку из объекта projects
+        {projects.map((item) => {
+          const text = t.projects.list.find((c) => c.id === item.id);
+          const tags = text?.tags ?? [];
+          return (
+            <div
+              className="lg:min-h-[32.5rem] h-[28rem] flex items-center justify-center sm:w-96 w-[80vw]"
+              key={item.id}
             >
-              <div className="relative flex items-center justify-center sm:w-96 w-[80vw] overflow-hidden h-[20vh] lg:h-[30vh] mb-10">
-                <div
-                  className="relative w-full h-full overflow-hidden lg:rounded-3xl"
-                  style={{ backgroundColor: "#10200c" }}
-                >
-                  <img src="/bg.png" alt="bgimg" />
+              <PinContainer title={text?.title ?? item.title} href={item.link}>
+                <div className="relative flex items-center justify-center sm:w-96 w-[80vw] overflow-hidden h-[18vh] lg:h-[24vh] mb-6">
+                  <div className="relative w-full h-full overflow-hidden lg:rounded-3xl bg-black-100">
+                    <img src="/bg.png" alt="bgimg" />
+                  </div>
+                  <img
+                    src={item.img}
+                    alt="cover"
+                    className="z-10 absolute bottom-0"
+                  />
                 </div>
-                <img
-                  src={item.img}
-                  alt="cover"
-                  className="z-10 absolute bottom-0"
-                />
-              </div>
 
-              <h1 className="font-bold lg:text-2xl md:text-xl text-base line-clamp-1">
-                {item.title}
-              </h1>
+                <h1 className="font-bold lg:text-2xl md:text-xl text-base line-clamp-1">
+                  {text?.title ?? item.title}
+                </h1>
 
-              <p
-                className="lg:text-xl lg:font-normal font-light text-sm line-clamp-2"
-                style={{
-                  color: "#b6ff3c",
-                  margin: "1vh 0",
-                }}
-              >
-                {item.des}
-              </p>
+                <p className="lg:text-lg lg:font-normal font-light text-sm text-white-100 line-clamp-3 my-3">
+                  {text?.des ?? item.des}
+                </p>
 
-              <div className="flex items-center justify-between mt-7 mb-3">
-                <div className="flex items-center">
-                  {item.iconLists.map((icon, index) => (
-                    <div
-                      key={index}
-                      className="border border-white/[.2] rounded-full bg-black lg:w-10 lg:h-10 w-8 h-8 flex justify-center items-center"
-                      style={{
-                        transform: `translateX(-${5 * index + 2}px)`,
-                      }}
+                <div className="flex flex-wrap gap-2 my-3">
+                  {tags.map((tag) => (
+                    <span
+                      key={tag}
+                      className="rounded-full border border-cyan/30 bg-cyan/5 px-3 py-1 text-xs text-cyan"
                     >
-                      <img src={icon} alt="icon5" className="p-2" />
-                    </div>
+                      {tag}
+                    </span>
                   ))}
                 </div>
 
-                <div className="flex justify-center items-center">
-                  {item.link.startsWith("http") && (
-                    <a href={item.link} target="_blank" rel="noopener noreferrer" className="flex justify-center items-center z-10">
-                      <p className="flex lg:text-xl md:text-xs text-sm text-neon">
-                          View project
-                      </p>
-                        <FaLocationArrow className="ms-3" color="#b6ff3c" />
-                      </a>
-                  )}
-                </div>
-              </div>
-            </PinContainer>
-          </div>
-        ))}
+                <a
+                  href={`mailto:kaynnanx1@gmail.com?subject=${encodeURIComponent(t.projects.subject + ": " + (text?.title ?? item.title))}`}
+                  className="flex items-center justify-center z-10 mt-4 text-neon font-semibold hover:text-cyan transition-colors"
+                >
+                  <span className="text-sm">{t.projects.ctaSimilar}</span>
+                  <FaLocationArrow className="ms-2" color="#d4af37" />
+                </a>
+              </PinContainer>
+            </div>
+          );
+        })}
       </div>
     </div>
   );

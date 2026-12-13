@@ -1,15 +1,14 @@
 "use client";
 
-import React from "react";
-
 import { companies } from "@/data";
+import { useI18n } from "./LanguageProvider";
 
 const Clients = () => {
+  const { t } = useI18n();
+
   return (
     <section className="py-20">
-      <h2 className="heading">
-        Technologies I <span className="text-neon">work with</span>
-      </h2>
+      <h2 className="heading">{t.clients.heading}</h2>
 
       <div className="flex flex-wrap items-center justify-center gap-4 md:gap-16 max-lg:mt-10 mt-10">
         {companies.map((company) => (

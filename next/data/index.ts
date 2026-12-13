@@ -1,9 +1,9 @@
 export const navItems = [
-  { name: "About", link: "#about" },
-  { name: "Projects", link: "#projects" },
-  { name: "Posts", link: "#posts" },
-  { name: "Contact", link: "#contact" },
-];
+  { key: "about", link: "#about" },
+  { key: "projects", link: "#projects" },
+  { key: "posts", link: "#posts" },
+  { key: "contact", link: "#contact" },
+] as const;
 
 export const gridItems = [
   {

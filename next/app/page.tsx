@@ -6,7 +6,7 @@ import Hero from "@/components/Hero";
 import Grid from "@/components/Grid";
 import Footer from "@/components/Footer";
 import Clients from "@/components/Clients";
-import Approach from "@/components/Approach";
+import Solutions from "@/components/Solutions";
 import Experience from "@/components/Experience";
 import RecentProjects from "@/components/RecentProjects";
 import Posts from "@/components/Posts";
@@ -23,7 +23,7 @@ const Home = () => {
         <Posts />
         <Clients />
         <Experience />
-        <Approach />
+        <Solutions />
         <Footer />
       </div>
     </main>

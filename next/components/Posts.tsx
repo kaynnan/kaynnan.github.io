@@ -3,13 +3,18 @@
 import { FaLocationArrow } from "react-icons/fa6";
 
 import { posts } from "@/data/posts";
+import { useI18n } from "./LanguageProvider";
 import { PinContainer } from "./ui/Pin";
 
 const Posts = () => {
+  const { t } = useI18n();
+  const words = t.posts.heading.split(" ");
+
   return (
     <section id="posts" className="py-20">
       <h2 className="heading">
-        Writing about <span className="text-neon">what I build</span>
+        {words.slice(0, -2).join(" ")}{" "}
+        <span className="text-neon">{words.slice(-2).join(" ")}</span>
       </h2>
       <div className="flex flex-wrap items-center justify-center p-4 gap-16 mt-10">
         {posts.map((post) => (
@@ -54,8 +59,8 @@ const Posts = () => {
                   rel="noopener noreferrer"
                   className="flex items-center z-10 shrink-0"
                 >
-                  <p className="flex lg:text-xl md:text-xs text-sm text-neon">Read on LinkedIn</p>
-                  <FaLocationArrow className="ms-3" color="#b6ff3c" />
+                  <p className="flex lg:text-xl md:text-xs text-sm text-neon">{t.posts.cta}</p>
+                  <FaLocationArrow className="ms-3" color="#d4af37" />
                 </a>
               </div>
             </PinContainer>

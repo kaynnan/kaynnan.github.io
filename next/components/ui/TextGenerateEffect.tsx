@@ -33,7 +33,7 @@ export const TextGenerateEffect = ({
           return (
             <motion.span
               key={word + idx}
-              // change here if idx is greater than 3, change the text color to #b6ff3c
+              // change here if idx is greater than 3, change the text color to gold
               className={` ${idx > 3 ? "text-neon" : "dark:text-white text-black"
                 } opacity-0`}
             >
